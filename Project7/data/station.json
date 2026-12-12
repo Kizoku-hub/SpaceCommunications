@@ -1,0 +1,35 @@
+{
+  "id": 446,
+  "name": "IK1JNS-VHF",
+  "altitude": 4,
+  "min_horizon": 0,
+  "horizon_hard_limit": false,
+  "min_culmination": 10,
+  "min_culmination_hard_limit": false,
+  "lat": 44.04,
+  "lng": 8.22,
+  "qthlocator": "JN44ca",
+  "antenna": [
+    {
+      "frequency": 135000000,
+      "frequency_max": 148000000,
+      "band": "VHF",
+      "antenna_type": "turnstile",
+      "antenna_type_name": "Turnstile"
+    }
+  ],
+  "created": "2019-01-10T12:33:32Z",
+  "last_seen": "2025-12-14T13:23:53Z",
+  "observations": 12749,
+  "future_observations": 0,
+  "description": "Raspberry PI4 , Nooelec RTL-SDR v5 SDR - NESDR SMArt HF/VHF/UHF (100kHz-1.75GHz) TCXO, Turnstile Antenna VHF, Notch filter FM 88-108 Mhz, Docker setup, addons, gr_satellites, auto-scheduler.\r\n73 de pino@ik1jns",
+  "client_version": "1.8.1+50.g0231e4c.dirty",
+  "target_utilization": 100,
+  "image": "https://network-satnogs.freetls.fastly.net/media/ground_stations/photo_2024-03-02_16-04-49.jpg",
+  "success_rate": 79,
+  "owner": "ik1jns",
+  "is_connected": false,
+  "is_available": true,
+  "testing": true,
+  "status": "Offline"
+}
