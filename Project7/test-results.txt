@@ -1,0 +1,9 @@
+test_distance (__main__.ReceiverTests.test_distance) ... ok
+test_geometry (__main__.ReceiverTests.test_geometry) ... ok
+test_layout (__main__.ReceiverTests.test_layout) ... ok
+test_noise (__main__.ReceiverTests.test_noise) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.409s
+
+OK

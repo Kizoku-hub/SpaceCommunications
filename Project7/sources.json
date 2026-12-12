@@ -1,0 +1,114 @@
+{
+  "observation.json": {
+    "url": "https://network.satnogs.org/api/observations/11510920/?format=json",
+    "snapshot": {
+      "id": 11510920,
+      "start": "2025-04-30T20:19:01Z",
+      "end": "2025-04-30T20:34:58Z",
+      "ground_station": 446,
+      "transmitter": "kE4VaYKpnFmzEquEjKKi8D",
+      "norad_cat_id": 33591,
+      "payload": null,
+      "waterfall": "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2025/4/30/20/11510920/waterfall_11510920_2025-04-30T20-19-01.png",
+      "demoddata": [
+        {
+          "payload_demod": "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2025/4/30/20/11510920/data_11510920_2025-04-30T20-19-01.png"
+        }
+      ],
+      "station_name": "IK1JNS-VHF",
+      "station_lat": 44.04,
+      "station_lng": 8.22,
+      "station_alt": 4,
+      "archived": true,
+      "vetted_user": null,
+      "vetted_datetime": null,
+      "archive_url": "https://archive.org/download/satnogs-observations-011510001-011520000/satnogs-observations-011510001-011511000.zip/satnogs_11510920_2025-04-30T20-19-01.ogg",
+      "client_version": "1.8.1+50.g0231e4c.dirty",
+      "client_metadata": "{\"radio\": {\"name\": \"gr-satnogs\", \"version\": \"v2.3-compat-xxx-v2.3.5.0\", \"parameters\": {\"soapy-rx-device\": \"driver=rtlsdr,serial=446\", \"samp-rate-rx\": \"2.048e6\", \"rx-freq\": \"137100000\", \"file-path\": \"/tmp/.satnogs/data/receiving_satnogs_11510920_2025-04-30T20-19-01.out\", \"waterfall-file-path\": \"/tmp/.satnogs/data/receiving_waterfall_11510920_2025-04-30T20-19-01.dat\", \"decoded-data-file-path\": \"/tmp/.satnogs/data/receiving_data_11510920_2025-04-30T20-19-01.png\", \"doppler-correction-per-sec\": null, \"lo-offset\": null, \"ppm\": \"-2\", \"rigctl-host\": \"rigctld\", \"rigctl-port\": \"4532\", \"gain-mode\": \"Overall\", \"gain\": \"42\", \"antenna\": \"RX\", \"dev-args\": \"rtl=0\", \"stream-args\": null, \"tune-args\": null, \"other-settings\": null, \"dc-removal\": null, \"bb-freq\": null, \"bw\": null, \"enable-iq-dump\": \"0\", \"iq-file-path\": null, \"udp-dump-host\": \"0.0.0.0\", \"udp-dump-port\": 57356, \"wpm\": null, \"baudrate\": null, \"framing\": null}}, \"latitude\": 44.04, \"longitude\": 8.22, \"elevation\": 4, \"frequency\": 137100000}",
+      "status": "good",
+      "status_certainty": null,
+      "waterfall_status": "unknown",
+      "waterfall_status_user": null,
+      "waterfall_status_datetime": null,
+      "rise_azimuth": 158.0,
+      "set_azimuth": 348.0,
+      "max_altitude": 75.0,
+      "transmitter_uuid": "kE4VaYKpnFmzEquEjKKi8D",
+      "transmitter_description": "APT Downlink",
+      "transmitter_type": "Transmitter",
+      "transmitter_uplink_low": null,
+      "transmitter_uplink_high": null,
+      "transmitter_uplink_drift": null,
+      "transmitter_downlink_low": 137100000,
+      "transmitter_downlink_high": 137100000,
+      "transmitter_downlink_drift": null,
+      "transmitter_mode": "APT",
+      "transmitter_invert": false,
+      "transmitter_baud": null,
+      "transmitter_updated": "2019-04-18T05:39:53.343316Z",
+      "transmitter_status": "active",
+      "tle0": "NOAA 19",
+      "tle1": "1 33591U 09005A   25119.14418203  .00000322  00000+0  19539-3 0  9992",
+      "tle2": "2 33591  98.9997 183.6116 0014786 119.6031 240.6616 14.13351206836252",
+      "tle_source": "Celestrak (active)",
+      "center_frequency": null,
+      "observer": "ik1jns",
+      "observation_frequency": 137100000,
+      "transmitter_unconfirmed": false,
+      "sat_id": "LSCG-5988-6402-6624-6585",
+      "transmitter_parameters": null
+    },
+    "sha256": "06f5ccf89e7a3ea8a373b439b666ef87bd35adb410ae4614b0885793d1c45769"
+  },
+  "station.json": {
+    "url": "https://network.satnogs.org/api/stations/446/?format=json",
+    "snapshot": {
+      "id": 446,
+      "name": "IK1JNS-VHF",
+      "altitude": 4,
+      "min_horizon": 0,
+      "horizon_hard_limit": false,
+      "min_culmination": 10,
+      "min_culmination_hard_limit": false,
+      "lat": 44.04,
+      "lng": 8.22,
+      "qthlocator": "JN44ca",
+      "antenna": [
+        {
+          "frequency": 135000000,
+          "frequency_max": 148000000,
+          "band": "VHF",
+          "antenna_type": "turnstile",
+          "antenna_type_name": "Turnstile"
+        }
+      ],
+      "created": "2019-01-10T12:33:32Z",
+      "last_seen": "2025-12-14T13:23:53Z",
+      "observations": 12749,
+      "future_observations": 0,
+      "description": "Raspberry PI4 , Nooelec RTL-SDR v5 SDR - NESDR SMArt HF/VHF/UHF (100kHz-1.75GHz) TCXO, Turnstile Antenna VHF, Notch filter FM 88-108 Mhz, Docker setup, addons, gr_satellites, auto-scheduler.\r\n73 de pino@ik1jns",
+      "client_version": "1.8.1+50.g0231e4c.dirty",
+      "target_utilization": 100,
+      "image": "https://network-satnogs.freetls.fastly.net/media/ground_stations/photo_2024-03-02_16-04-49.jpg",
+      "success_rate": 79,
+      "owner": "ik1jns",
+      "is_connected": false,
+      "is_available": true,
+      "testing": true,
+      "status": "Offline"
+    },
+    "sha256": "eeda9727c05de8eba4150538f69a992b23121dcd4547cbc00b75fd03e9d8cfe3"
+  },
+  "pass.ogg": {
+    "url": "https://archive.org/download/satnogs-observations-011510001-011520000/satnogs-observations-011510001-011511000.zip/satnogs_11510920_2025-04-30T20-19-01.ogg",
+    "sha256": "d5793d10cf815745bf9c4ae8ba5357b7e585500d09043576fe6effe2839a954d"
+  },
+  "waterfall.png": {
+    "url": "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2025/4/30/20/11510920/waterfall_11510920_2025-04-30T20-19-01.png",
+    "sha256": "bd7ee0cf45711d69417dee4541c76ab90340fb5a320016639a77863967d718e6"
+  },
+  "station.png": {
+    "url": "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2025/4/30/20/11510920/data_11510920_2025-04-30T20-19-01.png",
+    "sha256": "852233b38713767ef4f3d3a5653c91a42e353548c1e471286be34b6a5c797854"
+  }
+}
